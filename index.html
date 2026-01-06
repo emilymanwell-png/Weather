@@ -13,7 +13,7 @@
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            background: linear-gradient(135deg, #f5f1ed 0%, #faf8f5 100%);
+            background: #ffffff;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -22,12 +22,15 @@
         }
 
         .container {
-            background: linear-gradient(to bottom, #ffffff 0%, #fefdfb 100%);
+            background: linear-gradient(135deg, #f5f1ed 0%, #faf8f5 100%);
             border-radius: 20px;
             box-shadow: 0 20px 60px rgba(139, 119, 101, 0.08), 0 0 1px rgba(0, 0, 0, 0.05);
             padding: 24px 32px;
-            max-width: 680px;
+            max-width: 520px;
             width: 100%;
+            aspect-ratio: 1 / 1;
+            display: flex;
+            flex-direction: column;
             border: 1px solid rgba(217, 204, 191, 0.3);
         }
 
@@ -78,14 +81,17 @@
 
         .weather-layout {
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 30px;
+            gap: 16px;
+            height: 100%;
         }
 
         .weather-left {
             display: flex;
+            flex-direction: column;
             align-items: center;
-            gap: 20px;
+            gap: 10px;
             flex-shrink: 0;
         }
 
@@ -118,14 +124,13 @@
             display: flex;
             flex-direction: column;
             padding: 10px 12px;
-            margin-left: auto;
-            margin-right: 8px;
-            background: linear-gradient(135deg, #faf8f5 0%, #f5f1ed 100%);
+            background: linear-gradient(135deg, #ffffff 0%, #fefdfb 100%);
             border-radius: 8px;
             border: 1px solid rgba(217, 204, 191, 0.25);
             flex-shrink: 0;
             min-width: 100px;
             max-width: 140px;
+            text-align: center;
         }
 
         .location {
@@ -145,7 +150,6 @@
             display: flex;
             gap: 12px;
             justify-content: center;
-            margin: 0 12px;
         }
 
         .detail-card {
